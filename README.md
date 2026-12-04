@@ -43,6 +43,10 @@ Edit the constants at the top of `src/main.swift`, then rebuild and reinstall:
 
 `workInterval` can also be overridden for testing: `EYEBREAK_SECONDS=12 build/EyeBreak.app/Contents/MacOS/EyeBreak`. Pass `--test` to fire one notification immediately.
 
+## Credits
+
+Built with [Claude](https://www.anthropic.com/claude) (Anthropic), credited as a co-author.
+
 ## License
 
 MIT
